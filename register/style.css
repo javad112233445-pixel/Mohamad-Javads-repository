@@ -10,7 +10,8 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: #fffffffd;
+        background: #cececefd;
+
 }
 
 .wrapper {
@@ -54,6 +55,12 @@ h1 {
 }
 
 
+.remember-forgot a {
+    color: #000000;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
 .wrapper .btn {
     height: 40px;
     width: 100%;
@@ -78,7 +85,7 @@ h1 {
 @media (max-width: 480px) {
     .wrapper {
         max-width: 300px;
-        /* Only section made by AI */
+        /* change this number to make it bigger or smaller */
         border-width: 10px;
     }
 
