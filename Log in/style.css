@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #fffffffd;
+}
+
+.wrapper {
+    width: 350px;
+    background: #b5b5b5;
+    height: 100%;
+    outline: none;
+    border: 15px solid #b5b5b5;
+    border-radius: 10px;
+}
+
+.input-box input::placeholder {
+    color: #4e4e4e;
+    font-size: 14px;
+}
+
+.input-box input {
+    width: 96%;
+    height: 35px;
+    background: #b5b5b5;
+    border: 2px solid #262626;
+    outline: none;
+    border-radius: 10px;
+    padding: 0 8px;
+    font-size: 16px;
+    color: #2b2b2b;
+    margin: 6px
+}
+
+h1 {
+    color: #000000;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.wrapper .input-box {
+    width: 100%;
+    margin-bottom: 20px;
+    background: #b5b5b5;
+    margin: 0px
+}
+
+
+.remember-forgot a {
+    color: #000000;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.wrapper .btn {
+    height: 40px;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 1px;
+    background: #000000;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.wrapper .register-link {
+    font-size: 14px;
+    color: #000000;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+    .wrapper {
+        max-width: 300px;
+        /* change this number to make it bigger or smaller */
+        border-width: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
