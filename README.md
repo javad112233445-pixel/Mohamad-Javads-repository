@@ -26,7 +26,7 @@ This is the first website project created by students under the guidance and sup
 - GitHub: [@Programming-instructor](https://github.com/Programming-instructor)
 - Email: mr.vosooghi.co@gmail.com
 
-## Students
+## Student
 
 - [Mohammad Javad Fallah Nia]
 
