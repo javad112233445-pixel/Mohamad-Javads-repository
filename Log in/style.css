@@ -81,6 +81,10 @@ h1 {
     margin-top: 20px;
 }
 
+.btn:hover {
+    background: #3b3b3b;
+}
+
 @media (max-width: 480px) {
     .wrapper {
         max-width: 300px;

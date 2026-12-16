@@ -75,6 +75,10 @@ h1 {
     cursor: pointer;
 }
 
+.wrapper .btn:hover {
+    background: #3b3b3b;
+}
+
 .wrapper .register-link {
     font-size: 14px;
     color: #000000;
